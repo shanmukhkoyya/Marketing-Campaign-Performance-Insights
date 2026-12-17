@@ -12,7 +12,9 @@
   <img src="https://img.shields.io/badge/Status-Completed-16803c?style=flat-square" alt="Completed"/>
 </p>
 
-## Executive summary
+[Open the analysis notebook](./Marketing_Campaign_Performance_Insights.ipynb) · [View charts 1](./campaign-analysis-gallery-1.jpg) · [View charts 2](./campaign-analysis-gallery-2.jpg)
+
+## Does higher engagement predict more conversions?
 
 This analysis reviews 22,029 campaign records to identify patterns in conversion, ROI, acquisition cost, and engagement. The results show that engagement is not a dependable stand-alone indicator of conversion (correlation approximately 0.01), while performance varies across audiences, languages, channels, and locations. The practical business takeaway is to assess campaigns using outcome measures together, then refine targeting and budget decisions using segment- and location-level evidence.
 
